@@ -5,14 +5,15 @@
 ```markdown
 .
 ├── README.md
+│
 ├── docs/
 │   ├── presentation.pdf
 │   └── proposal.pdf
 │
 ├── data/
 │   ├── project/
-│       ├── raw/
-│       └── processed/
+│   │   ├── raw/
+│   │   └── processed/
 │   └── extra_credit/
 │       ├── raw/
 │       └── processed/
