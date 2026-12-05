@@ -198,7 +198,7 @@ These experiments reconstruct the Feature Extraction & Selection process for def
 ### 7.3 Results
 
 <img width="847" height="257" alt="image (5)" src="https://github.com/user-attachments/assets/c5effdbf-7101-4637-8277-b9e374b70620" />
-<img width="668" height="190" alt="image (4)" src="https://github.com/user-attachments/assets/26147a09-ee46-49ec-858e-56d53339f944" />
+<img width="668" height="166" alt="image (4)" src="https://github.com/user-attachments/assets/b9a10b81-211e-4f7c-b6f3-30c9cfc8672c" />
 
 #### Split vs. Join Comparison (Join / Split)
 
