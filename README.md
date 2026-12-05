@@ -211,7 +211,8 @@ Final experimental results and comparison graphs will be added later.
 │   │   ├── XGBoost.ipynb
 │   │   └── LightGBM.ipynb
 │   │
-│   └── 04_Result_Visualization.ipynb
+│   ├── 04_Result_Visualization.ipynb
+│   └── save_results.py
 |
 └── extra_credit/
     ├── 01_Extra_Credit_Data_Preprocessing.ipynb
@@ -238,6 +239,7 @@ All experiments are implemented using Google Colab. Users can either execute the
 3. Upload the downloaded datasets and notebooks to Google Drive.
 4. Open each notebook using Google Colab. In Google Drive, right-click the notebook and select **Open with Google Colaboratory**.
 5. Modify the dataset input and output paths in the notebooks to match their locations in Google Drive.
+6. Download `save_results.py` from the `project/` folder and upload it to the Google Drive project folder.
 
 ### 9.2 Original Project
 
