@@ -158,7 +158,24 @@ Google Colab (NVIDIA Tesla T4 GPU)
 
 ## 6. Experimental Results
 
-Experimental results and comparison graphs will be added based on the final presentation materials.
+<img width="851" height="474" alt="image (2)" src="https://github.com/user-attachments/assets/3063b78f-dd99-48d6-8448-055c3ff9982a" />
+<img width="1681" height="532" alt="image (3)" src="https://github.com/user-attachments/assets/7b10b944-14bc-4107-b0ba-1996b4cce62b" />
+
+| model | closed | open_binary | open_multi |
+| --- | --- | --- | --- |
+| LogisticRegression | 0.4013 | 0.6884 | 0.2662 |
+| SVM | 0.7024 | 0.8769 | 0.6897 |
+| RandomForest | 0.7684 | 0.8436 | 0.7462 |
+| LightGBM | 0.7600 | 0.8598 | 0.7516 |
+| XGBoost | 0.7461 | 0.8626 | 0.7402 |
+
+| Model | Closed Top-5 Acc. | Binary ROC-AUC | Binary TPR / FPR | Multi Balanced Acc. | Multi Detection FPR |
+| --- | --- | --- | --- | --- | --- |
+| Logistic Regression | 0.651 | 0.752 | 0.676 / 0.287 | 0.396 | 0.988 |
+| SVM | 0.868 | 0.918 | 0.928 / 0.221 | 0.610 | 0.154 |
+| Random Forest | 0.897 | 0.920 | 0.934 / 0.328 | 0.651 | 0.068 |
+| LightGBM | 0.894 | 0.926 | 0.924 / 0.262 | 0.667 | 0.083 |
+| XGBoost | 0.887 | 0.927 | 0.924 / 0.255 | 0.637 | 0.058 |
 
 ## 7. Extra Credit
 
