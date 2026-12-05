@@ -197,7 +197,18 @@ These experiments reconstruct the Feature Extraction & Selection process for def
 
 ### 7.3 Results
 
-Final experimental results and comparison graphs will be added later.
+<img width="847" height="257" alt="image (5)" src="https://github.com/user-attachments/assets/c5effdbf-7101-4637-8277-b9e374b70620" />
+<img width="668" height="190" alt="image (4)" src="https://github.com/user-attachments/assets/26147a09-ee46-49ec-858e-56d53339f944" />
+
+#### Split vs. Join Comparison (Join / Split)
+
+| Scenario | Metric | SVM | XGBoost | RandomForest | LightGBM | LogisticRegression |
+| --- | --- | --- | --- | --- | --- | --- |
+| Closed | Accuracy | 0.589 / 0.067 | 0.700 / 0.086 | 0.722 / 0.083 | 0.698 / 0.085 | 0.388 / 0.042 |
+| Open Binary | Accuracy | 0.733 / 0.556 | 0.794 / 0.571 | 0.796 / 0.570 | 0.776 / 0.576 | 0.614 / 0.532 |
+| Open Binary | ROC-AUC | 0.810 / 0.578 | 0.876 / 0.610 | 0.877 / 0.605 | 0.864 / 0.607 | 0.659 / 0.560 |
+| Open Multi | Macro F1 | 0.286 / 0.010 | 0.643 / 0.056 | 0.609 / 0.026 | 0.596 / 0.022 | — |
+| Open Multi | Balanced Accuracy | — | — | — | — | 0.384 / 0.046 |
 
 ## 8. Repository Structure
 
