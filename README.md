@@ -197,6 +197,7 @@ These experiments reconstruct the Feature Extraction & Selection process for def
 
 ### 7.3 Results
 
+<img width="852" height="493" alt="image (2)" src="https://github.com/user-attachments/assets/315d7fb9-7113-483f-9d29-32338ff10772" />
 <img width="847" height="257" alt="image (5)" src="https://github.com/user-attachments/assets/c5effdbf-7101-4637-8277-b9e374b70620" />
 <img width="668" height="166" alt="image (4)" src="https://github.com/user-attachments/assets/b9a10b81-211e-4f7c-b6f3-30c9cfc8672c" />
 
